@@ -27,9 +27,9 @@ The following section covers Learning Paths for achieve Certifications.
 
 |Learn Course|Level|
 |--|--|
-|[AZ-104: Prerequisites for Azure administrators - Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/)|Beginner|
-|[AZ-104: Manage identities and governance in Azure - Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/)|Beginner|
-|[AZ-104: Implement and manage storage in Azure - Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/az-104-manage-storage/)|Beginner|
+|[AZ-104: Prerequisites for Azure administrators](https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/)|Beginner|
+|[AZ-104: Manage identities and governance in Azure](https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/)|Beginner|
+|[AZ-104: Implement and manage storage in Azure](https://learn.microsoft.com/en-us/training/paths/az-104-manage-storage/)|Beginner|
 |[AZ-104: Configure and manage virtual networks for Azure administrators - Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/az-104-manage-virtual-networks/)|Beginner|
-|[AZ-104: Deploy and manage Azure compute resources -  Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/az-104-manage-compute-resources/)|Beginner|
-|[AZ-104: Monitor and back up Azure resources - Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/)|Beginner|
+|[AZ-104: Deploy and manage Azure compute resources](https://learn.microsoft.com/en-us/training/paths/az-104-manage-compute-resources/)|Beginner|
+|[AZ-104: Monitor and back up Azure resources](https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/)|Beginner|
