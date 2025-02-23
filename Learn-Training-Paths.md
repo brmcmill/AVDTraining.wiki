@@ -13,7 +13,7 @@
 |[Monitor and Maintained an Azure Virtual Desktop Infrastructure](https://learn.microsoft.com/en-us/training/paths/monitor-maintain-azure-virtual-desktop-infrastructure/)|Intermediate|Monitoring and BCDR concepts|
 
 ---
-# Azure Storage Learn Resources
+# Azure Storage Learn Training Paths
 
 ## Storage Accounts
 
@@ -36,7 +36,7 @@
 |[Azure NetApp Files Fundamentals](https://learn.microsoft.com/en-us/training/paths/azure-netapp-files/)|Beginner|Azure NetApp Files concepts|
 
 ---
-# Azure Networking Learn Resources
+# Azure Networking Learn Training Paths
 
 |Learn Course|Level|
 |--|--|
@@ -47,7 +47,7 @@
 
 
 ---
-# Azure Monitoring Learn Resources
+# Azure Monitoring Learn Training Paths
 
 |Learn Course|Level|
 |--|--|
@@ -64,7 +64,7 @@
 |[Data Analysis with Azure Data Explorer with Kusto Query Language](https://learn.microsoft.com/en-us/training/paths/data-analysis-data-explorer-kusto-query-language/)|Beginner<br>Intermediate<br>Advanced|
 
 ---
-# Azure Security Learn Resources
+# Azure Security Learn Training Paths
 
 |Learn Course|Level|
 |--|--|
@@ -73,7 +73,7 @@
 |[Impelment Virtual Machine Host Security in Azure](https://learn.microsoft.com/en-us/training/paths/implement-host-security/)|Beginner<br>Intermediate|
 
 ---
-# Azure Automation Learn Resources
+# Azure Automation Learn Training Paths
 
 ## ARM
 
