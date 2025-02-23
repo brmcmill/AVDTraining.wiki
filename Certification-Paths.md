@@ -18,9 +18,6 @@ The following section covers Learning Paths for achieve Certifications.
 
 |Learn Course|Level|
 |--|--|
-
-|Learn Course|Level|
-|--|--|
 |[AZ-900: Microsoft Azure Fundamentals: Describe cloud concepts](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/)|Beginner|
 |[AZ-900: Microsoft Azure Fundamentals: Describe Azure architecture and services](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/)|Beginner|
 |[AZ900: Microsoft Azure Fundamentals: Describe Azure management and governance](https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/)|Beginner|
