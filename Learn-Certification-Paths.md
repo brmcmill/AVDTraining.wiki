@@ -33,3 +33,14 @@ The following section covers Learning Paths for achieve Certifications.
 |[AZ-104: Configure and manage virtual networks for Azure administrators - Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/az-104-manage-virtual-networks/)|Beginner|
 |[AZ-104: Deploy and manage Azure compute resources](https://learn.microsoft.com/en-us/training/paths/az-104-manage-compute-resources/)|Beginner|
 |[AZ-104: Monitor and back up Azure resources](https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/)|Beginner|
+
+---
+# [AZ-304: Microsoft Azure Infrastructure Solutions Architect Track](https://learn.microsoft.com/en-us/training/courses/az-305t00)
+
+|Learn Course|Level|
+|--|--|
+|[AZ-305: Microsoft Azure Architect Design Prerequisites](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-architect-design-prerequisites/)|Intermediate|
+|[AZ-305: Design identity, governance, and monitor solutions](https://learn.microsoft.com/en-us/training/paths/design-identity-governance-monitor-solutions/)|Advanced|
+|[AZ-305: Design business continuity solutions](https://learn.microsoft.com/en-us/training/paths/design-business-continuity-solutions/)|Advanced|
+|[AZ-305: Design data storage solutions](https://learn.microsoft.com/en-us/training/paths/design-data-storage-solutions/)|Advanced|
+|[AZ-305: Design infrastructure solutions](https://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/)|Advanced|

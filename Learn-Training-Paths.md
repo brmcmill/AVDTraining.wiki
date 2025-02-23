@@ -105,3 +105,9 @@ This section offers a collection of Azure Virtual Desktop resources and addition
 |Learn Course|Level|
 |--|--|
 |[Fundamentals of Terraform on Azure](https://learn.microsoft.com/en-us/training/paths/terraform-fundamentals/)|Beginner|
+
+---
+# Azure Governance
+
+- [Accelerate cloud adoption with the Microsoft Cloud Adoption Framework for Azure](https://learn.microsoft.com/en-us/training/paths/cloud-adoption-framework/)|Beginner|
+- [Build great solutions with the Microsoft Azure Well-Architected Framework](https://learn.microsoft.com/en-us/training/paths/azure-well-architected-framework/)|Beginner|
