@@ -23,7 +23,7 @@ The following section covers Learning Paths for achieve Certifications.
 |[AZ900: Microsoft Azure Fundamentals: Describe Azure management and governance](https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/)|Beginner|
 
 ---
-# [AZ-104: Azure Administrator Associate Track](https://learn.microsoft.com/en-us/training/courses/az-104t00)
+# [AZ-104: Microsoft Azure Administrator Associate Track](https://learn.microsoft.com/en-us/training/courses/az-104t00)
 
 |Learn Course|Level|
 |--|--|
