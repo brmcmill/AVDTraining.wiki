@@ -7,4 +7,4 @@ The following section covers Learning Paths for achieve Certifications.
 
 |Learn Course|Level|
 |--|--|
-|[AZ-140: Configuring and Operating Microsoft Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/training/courses/az-140t00)|Intermediate|
+|[AZ-140: Configuring and Operating Microsoft Azure Virtual Desktop - Microsoft Learn](https://learn.microsoft.com/en-us/training/courses/az-140t00)|Intermediate|
