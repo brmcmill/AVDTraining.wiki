@@ -1,3 +1,8 @@
+# Quickstart
+
+- [Quickstart: deploy a sample Azure Virtual Desktop environment | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/quickstart?tabs=windows)
+
+---
 # Azure Virtual Desktop YouTube Series
 
 - [Master Azure Virtual Desktop Today!](https://www.youtube.com/playlist?list=PL-V4YVm6AmwXGvQ46W8mHkpvm6S5IIitK)

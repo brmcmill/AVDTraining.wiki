@@ -1,6 +1,7 @@
 # Azure Virtual Desktop Foundational Docs
 
 - [What is Azure Virtual Desktop? | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/overview)
+- [Licensing Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/licensing)
 - [Azure Virtual Desktop Terminology | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/terminology)
 - [Azure Virtual Desktop for the enterprise | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/azure-virtual-desktop/azure-virtual-desktop)
 - [Enterprise-scale support for Microsoft Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-virtual-desktop/enterprise-scale-landing-zone)
@@ -62,6 +63,7 @@
 ----
 # Cost and Governance
 
+- [Understand and estimate costs for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/understand-estimate-costs)
 - [Azure Virtual Desktop Pricing | Microsoft Learn](https://azure.microsoft.com/en-us/pricing/details/virtual-desktop/)
 - [Tag Azure Virtual Desktop resources to manage costs | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/tag-virtual-desktop-resources)
 
