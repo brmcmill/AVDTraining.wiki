@@ -15,8 +15,6 @@
 ---
 # Azure Storage Learn Training Paths
 
-## Storage Accounts
-
 |Learn Course|Level|
 |--|--|
 [Architect Storage Infrastructure in Azure](https://learn.microsoft.com/en-us/training/paths/architect-storage-infrastructure/)|Intermediate|
