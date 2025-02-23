@@ -8,7 +8,7 @@
 |[Deliver Remote Desktops and Apps with Azure Virtual Desktop](https://learn.microsoft.com/en-us/training/paths/m365-wvd/)|Intermediate|Foundational concepts|
 |[Plan an Azure Virtual Desktop Implementation](https://learn.microsoft.com/en-us/training/paths/plan-azure-virtual-desktop-implementation/)|Intermediate|Design concepts|
 |[Implement an Azure Virtual Desktop Infrastructure](https://learn.microsoft.com/en-us/training/paths/implement-azure-virtual-infrastructure/)|Intermediate|Infrastructure concepts|
-|[Manage User Environments and Apps for Azure Virtual Desktop](https://learn.microsoft.com/en-us/training/paths/manage-user-environments-apps/)|Intermediate|User Experience, FSLogix and Application concepts|
+|[Manage User Environments and Apps for Azure Virtual Desktop](https://learn.microsoft.com/en-us/training/paths/manage-user-environments-apps/)|Intermediate|User Experience, FSLogix, and Application concepts|
 |[Manage Access and Security for Azure Virtual Desktop](https://learn.microsoft.com/en-us/training/paths/manage-access-security/)|Intermediate|Access and Security Concepts|
 |[Monitor and Maintained an Azure Virtual Desktop Infrastructure](https://learn.microsoft.com/en-us/training/paths/monitor-maintain-azure-virtual-desktop-infrastructure/)|Intermediate|Monitoring and BCDR concepts|
 
