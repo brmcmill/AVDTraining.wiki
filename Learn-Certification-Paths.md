@@ -35,7 +35,7 @@ The following section provides Learning Paths to help you achieve various certif
 |[AZ-104: Monitor and back up Azure resources](https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/)|Beginner|
 
 ---
-# [AZ-304: Microsoft Azure Infrastructure Solutions Architect Track](https://learn.microsoft.com/en-us/training/courses/az-305t00)
+# [AZ-305: Microsoft Azure Solutions Architect Track](https://learn.microsoft.com/en-us/training/courses/az-305t00)
 
 |Learn Course|Level|
 |--|--|
