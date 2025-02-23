@@ -1,4 +1,4 @@
-The following section covers Learning Paths for achieve Certifications.
+The following section provides Learning Paths to help you achieve various certifications for Azure Virtual Desktop initiatives.
 
 - [Understaing Microsoft Azure Certification | Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/posts/understanding-microsoft-azure-certifications)
 
