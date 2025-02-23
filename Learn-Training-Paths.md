@@ -73,6 +73,14 @@ This section offers a collection of Azure Virtual Desktop resources and addition
 |[Impelment Virtual Machine Host Security in Azure](https://learn.microsoft.com/en-us/training/paths/implement-host-security/)|Beginner<br>Intermediate|
 
 ---
+# Azure Governance
+
+|Learn Course|Level|
+|--|--|
+- [Accelerate cloud adoption with the Microsoft Cloud Adoption Framework for Azure](https://learn.microsoft.com/en-us/training/paths/cloud-adoption-framework/)|Beginner|
+- [Build great solutions with the Microsoft Azure Well-Architected Framework](https://learn.microsoft.com/en-us/training/paths/azure-well-architected-framework/)|Beginner|
+
+---
 # Azure Automation Learn Training Paths
 
 ## ARM
@@ -105,9 +113,3 @@ This section offers a collection of Azure Virtual Desktop resources and addition
 |Learn Course|Level|
 |--|--|
 |[Fundamentals of Terraform on Azure](https://learn.microsoft.com/en-us/training/paths/terraform-fundamentals/)|Beginner|
-
----
-# Azure Governance
-
-- [Accelerate cloud adoption with the Microsoft Cloud Adoption Framework for Azure](https://learn.microsoft.com/en-us/training/paths/cloud-adoption-framework/)|Beginner|
-- [Build great solutions with the Microsoft Azure Well-Architected Framework](https://learn.microsoft.com/en-us/training/paths/azure-well-architected-framework/)|Beginner|
