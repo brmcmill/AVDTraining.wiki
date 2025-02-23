@@ -1,3 +1,5 @@
+This section offers a collection of Azure Virtual Desktop resources and additional learning paths. These materials are designed to help you understand and manage various concepts and scenarios you may encounter while working with Azure Virtual Desktop environments.
+
 # [Azure Virtual Desktop Overall Learn Courses](https://learn.microsoft.com/en-us/training/browse/?expanded=azure&products=azure-virtual-desktop)
 
 ---
