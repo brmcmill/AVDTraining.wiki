@@ -1,6 +1,6 @@
 # Quickstart
 
-- [Quickstart: deploy a sample Azure Virtual Desktop environment | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/quickstart?tabs=windows)
+- [Quickstart: Deploy a sample Azure Virtual Desktop environment | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/quickstart?tabs=windows)
 
 ---
 # Azure Virtual Desktop YouTube Series
@@ -10,6 +10,10 @@
 
 ---
 # GitHub Resources
+
+## ARM Templates
+
+- [ARM Azure Virtual Desktop Templates | GitHub](https://github.com/Azure/RDS-Templates/tree/master/ARM-wvd-templates)
 
 ## Azure Landing Zones
 
@@ -42,8 +46,7 @@
 - [Azure Virtual Desktop - Jason Masten - Image Builder Automation | GitHub](https://github.com/jamasten/AzureImageBuilderAutomation)
 - [Azure Image Builder - Quickstarts and Solutions | GitHub](https://github.com/Azure/azvmimagebuilder)
 - [Azure Virtual Desktop - MLZ - Zero Trust Imaging | GitHub](https://github.com/Azure/missionlz/tree/main/src/bicep/add-ons/imaging)
-- [AVD Federal Deployment | GitHub](https://www.github.com/azure/federalavd)
-    - Focus on the Imaging Service in the Repo
+- [AVD Federal Deployment - Create a Custom Image | GitHub](https://github.com/Azure/FederalAVD/blob/main/docs/quickStart.md#create-a-custom-image-optional)
 
 ## Intune
 

@@ -47,10 +47,18 @@
 - [Publish applications with RemoteApp in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/publish-applications-stream-remoteapp?tabs=portal)
 - [App attach and MSIX app attach in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach)
 - [Create an MSIX image to use with app attach in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-create-msix-image?tabs=cim)
+- [Test MSIX Packages for App Attach | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-test-msix-packages?tabs=posh6%2Ccimfs)
 - [FSLogix Apps RuleEditor and Rule Sets | Microsoft Learn](https://learn.microsoft.com/en-us/fslogix/concepts-fslogix-apps-rule-editor-rule-sets)
 - [Tutorial: Create and Implement Rule Sets (Application Masking) | Microsoft Learn](https://learn.microsoft.com/en-us/fslogix/tutorial-application-rule-sets)
 - [Install Office on a custom VHD image | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/install-office-on-wvd-master-image)
 - [Use Microsoft Teams on Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/teams-on-avd)
+
+## MSIX
+
+- [What is MSIX | Microsoft Learn](https://learn.microsoft.com/en-us/windows/msix/overview)
+- [Create a certificate for package signing | Microsoft Learn](https://learn.microsoft.com/en-us/windows/msix/package/create-certificate-package-signing)
+- [MSIX validation, testing, and troubleshooting | Microsoft Learn](https://learn.microsoft.com/en-us/windows/msix/desktop/validation-overview)
+- [MSIX Partners | MicrosofT Learn](https://learn.microsoft.com/en-us/windows/msix/desktop/desktop-to-uwp-third-party-installer)
 
 ---
 # Autoscaling
@@ -60,41 +68,15 @@
 - [Set up diagnostics for Autoscale in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/autoscale-diagnostics)
 - [Azure Virtual Desktop autoscale FAQ | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/autoscale-faq)
 
-----
-# Cost and Governance
-
-- [Understand and estimate costs for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/understand-estimate-costs)
-- [Azure Virtual Desktop Pricing | Microsoft Learn](https://azure.microsoft.com/en-us/pricing/details/virtual-desktop/)
-- [Tag Azure Virtual Desktop resources to manage costs | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/tag-virtual-desktop-resources)
-
 ---
-# Networking and Firewalls
+# Automation
 
-- [Understanding Azure Virtual Desktop network connectivity | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/network-connectivity)
-- [Use Azure Firewall to protect Azure Virtual Desktop deployments | Microsoft Learn](https://learn.microsoft.com/en-us/azure/firewall/protect-azure-virtual-desktop)
-- [Required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/required-fqdn-endpoint?tabs=azure)
-- [Check access to required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/check-access-validate-required-fqdn-endpoint)
-- [Proxy server guidelines for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/proxy-server-support)
-- [Analyze connection quality in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-latency)
-- [RDP Shortpath for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-shortpath?tabs=managed-networks)
-- [Remote Desktop Protocol (RDP) bandwidth requirements | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-bandwidth)
-- [Manage Network Watcher Agent virtual machine extension for Windows | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-agent-windows?tabs=portal)
-- [NetworK Watcher FAQ | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/frequently-asked-questions)
-- [Connection Monitor | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-overview)
-
----
-# Imaging
-
-- [Custom image templates in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/custom-image-templates)
-- [Use custom image templates to create custom images in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/create-custom-image-templates)
-- [Azure Image Builder Overview | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/image-builder-overview)
-- [Troubleshooting Custom Image Templates | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/troubleshoot-custom-image-templates)
-- [Troubleshooting Azure Image Builder | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-troubleshoot)
-- [Store and share images in an Azure Compute Gallery | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/shared-image-galleries?tabs=vmsource%2Cazure-cli)
-- [Create an Azure Virtual Desktop image by using VM Image Builder and PowerShell | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/image-builder-virtual-desktop)
-- [Azure VM Image Builder service DevOps task | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-devops-task)
-- [Create an image and use a user-assigned managed identity to access files in an Azure storage account | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-user-assigned-identity)
-
+- [Microsoft.DesktopVirtualization - AppAttach | Microsoft Learn](https://learn.microsoft.com/en-us/azure/templates/microsoft.desktopvirtualization/appattachpackages?pivots=deployment-language-bicep)
+- [Microsoft.DesktopVirtualization - Application Groups | Microsoft Learn](https://learn.microsoft.com/en-us/azure/templates/microsoft.desktopvirtualization/applicationgroups?pivots=deployment-language-bicep)
+- [Microsoft.DesktopVirtualization - Host Pools | Microsoft Learn](https://learn.microsoft.com/en-us/azure/templates/microsoft.desktopvirtualization/hostpools?pivots=deployment-language-bicep)
+- [Microsoft.DesktopVirtualization - Scaling Plans | Microsoft Learn](https://learn.microsoft.com/en-us/azure/templates/microsoft.desktopvirtualization/scalingplans?pivots=deployment-language-bicep)
+- [Microsoft.DesktopVirtualization - Workspaces | Microsoft Learn](https://learn.microsoft.com/en-us/azure/templates/microsoft.desktopvirtualization/workspaces?pivots=deployment-language-bicep)
+- [Configure Azure Virtual Desktop with Terraform | Microsoft Learn](https://learn.microsoft.com/en-us/azure/developer/terraform/configure-azure-virtual-desktop)
 
 ---
 # Clients
@@ -102,6 +84,13 @@
 - [Windows App Overview | Microsoft Learn](https://learn.microsoft.com/en-us/windows-app/overview)
 - [Remote Desktop clients for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/users/remote-desktop-clients-overview?context=%2Fazure%2Fvirtual-desktop%2Fcontext%2Fcontext)
 - [Compare Remote Desktop app features across platforms and devices | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/compare-remote-desktop-clients?pivots=azure-virtual-desktop&context=%2Fwindows-server%2Fcontext%2Fwindows-server-remote-desktop-services)
+
+----
+# Cost and Governance
+
+- [Understand and estimate costs for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/understand-estimate-costs)
+- [Azure Virtual Desktop Pricing | Microsoft Learn](https://azure.microsoft.com/en-us/pricing/details/virtual-desktop/)
+- [Tag Azure Virtual Desktop resources to manage costs | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/tag-virtual-desktop-resources)
 
 ---
 # Endpoint Management
@@ -135,6 +124,34 @@
 
 - [Store FSLogix profile containers on Azure NetApp Files | Microsoft Learn](https://learn.microsoft.com/en-us/fslogix/how-to-configure-profile-container-netapp)
 - [Troubleshoot Azure NetApp Files using diagnose and solve problems tool | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-diagnose-solve-problems)
+
+---
+# Imaging
+
+- [Custom image templates in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/custom-image-templates)
+- [Use custom image templates to create custom images in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/create-custom-image-templates)
+- [Azure Image Builder Overview | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/image-builder-overview)
+- [Troubleshooting Custom Image Templates | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/troubleshoot-custom-image-templates)
+- [Troubleshooting Azure Image Builder | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-troubleshoot)
+- [Store and share images in an Azure Compute Gallery | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/shared-image-galleries?tabs=vmsource%2Cazure-cli)
+- [Create an Azure Virtual Desktop image by using VM Image Builder and PowerShell | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/image-builder-virtual-desktop)
+- [Azure VM Image Builder service DevOps task | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-devops-task)
+- [Create an image and use a user-assigned managed identity to access files in an Azure storage account | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-user-assigned-identity)
+
+---
+# Networking and Firewalls
+
+- [Understanding Azure Virtual Desktop network connectivity | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/network-connectivity)
+- [Use Azure Firewall to protect Azure Virtual Desktop deployments | Microsoft Learn](https://learn.microsoft.com/en-us/azure/firewall/protect-azure-virtual-desktop)
+- [Required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/required-fqdn-endpoint?tabs=azure)
+- [Check access to required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/check-access-validate-required-fqdn-endpoint)
+- [Proxy server guidelines for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/proxy-server-support)
+- [Analyze connection quality in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-latency)
+- [RDP Shortpath for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-shortpath?tabs=managed-networks)
+- [Remote Desktop Protocol (RDP) bandwidth requirements | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-bandwidth)
+- [Manage Network Watcher Agent virtual machine extension for Windows | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-agent-windows?tabs=portal)
+- [NetworK Watcher FAQ | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/frequently-asked-questions)
+- [Connection Monitor | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-overview)
 
 ---
 # Monitoring
