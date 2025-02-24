@@ -1,4 +1,4 @@
-# Welcome to the AVD Training Wiki!
+**Welcome to the AVD Training Wiki!**
 
 This wiki is a collection of training resources I've gathered over the years for Azure Virtual Desktop (AVD).
 
