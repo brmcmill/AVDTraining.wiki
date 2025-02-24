@@ -28,6 +28,7 @@
 - [Add session hosts to a host pool | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/add-session-hosts-host-pool?tabs=portal%2Cgui&pivots=host-pool-session-host-configuration)
 - [Supported RDP properties | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-properties?context=%2Fwindows-server%2Fcontext%2Fwindows-server-remote-desktop-services)
 - [Configure host pool load balancing in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/configure-host-pool-load-balancing?tabs=portal)
+- [Session Host Update for Azure Virtual Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/session-host-update)
 - [Microsoft Entra joined session hosts in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/azure-ad-joined-session-hosts)
 - [Enable GPU acceleration for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/graphics-enable-gpu-acceleration?tabs=intune)
 - [Set custom Remote Desktop Protocol (RDP) properties on a host pool in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/customize-rdp-properties?tabs=portal)
@@ -173,3 +174,4 @@
 - [Azure security baseline for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/azure-virtual-desktop-security-baseline?context=%2Fazure%2Fvirtual-desktop%2Fcontext%2Fcontext)
 - [Apply Zero Trust principles to an Azure Virtual Desktop deployment | Microsoft Learn](https://learn.microsoft.com/en-us/security/zero-trust/azure-infrastructure-avd?context=%2Fazure%2Fvirtual-desktop%2Fcontext%2Fcontext)
 - [Enable screen capture protection in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/screen-capture-protection?tabs=intune)
+- [Watermarking in Azure Virtual Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/watermarking?tabs=intune)

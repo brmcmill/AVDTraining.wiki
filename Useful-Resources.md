@@ -1,3 +1,5 @@
+These resources cover a wide range of topics from deployment, optimization, monitoring, and more, providing comprehensive support for managing Azure Virtual Desktop environments. This may include how to quickly deploy a lab, a proof of concept, or a production environment.
+
 # Quickstart
 
 - [Quickstart: Deploy a sample Azure Virtual Desktop environment | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/quickstart?tabs=windows)

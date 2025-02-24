@@ -1,6 +1,6 @@
 The following section provides Learning Paths to help you achieve various certifications for Azure Virtual Desktop initiatives.
 
-- [Understaing Microsoft Azure Certification | Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/posts/understanding-microsoft-azure-certifications)
+- [Understanding Microsoft Azure Certification | Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/posts/understanding-microsoft-azure-certifications)
 
 
 # [AZ-140: Microsoft Azure Virtual Desktop Specialty Track](https://learn.microsoft.com/en-us/training/courses/az-140t00)
