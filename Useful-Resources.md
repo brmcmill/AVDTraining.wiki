@@ -31,7 +31,7 @@ These resources cover a wide range of topics from deployment, optimization, moni
 ## Session Host Replacements
 
 - [Azure Virtual Desktop - AVD Session Host Replacer | GitHub](https://github.com/Azure/AVDSessionhostreplacer)
-- [Azure Virtual Desktop - Mike Dzikowski - Rip and Replace | GitHub](https://github.com/mikedzikowski/AVDRipAndReplace)
+- [Azure Virtual Desktop - Rip and Replace | GitHub](https://github.com/mikedzikowski/AVDRipAndReplace)
 
 ## FSLogix
 
