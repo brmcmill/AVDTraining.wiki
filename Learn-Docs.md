@@ -109,6 +109,21 @@
 - [Configure client device redirection settings for Windows App and the Remote Desktop app using Microsoft Intune | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/client-device-redirection-intune)
 
 ---
+# Firewalls and Networking
+
+- [Understanding Azure Virtual Desktop network connectivity | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/network-connectivity)
+- [Use Azure Firewall to protect Azure Virtual Desktop deployments | Microsoft Learn](https://learn.microsoft.com/en-us/azure/firewall/protect-azure-virtual-desktop)
+- [Required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/required-fqdn-endpoint?tabs=azure)
+- [Check access to required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/check-access-validate-required-fqdn-endpoint)
+- [Proxy server guidelines for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/proxy-server-support)
+- [Analyze connection quality in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-latency)
+- [RDP Shortpath for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-shortpath?tabs=managed-networks)
+- [Remote Desktop Protocol (RDP) bandwidth requirements | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-bandwidth)
+- [Manage Network Watcher Agent virtual machine extension for Windows | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-agent-windows?tabs=portal)
+- [NetworK Watcher FAQ | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/frequently-asked-questions)
+- [Connection Monitor | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-overview)
+
+---
 # FSLogix and Profiles
 
 - [What is FSLogix? | Microsoft Learn](https://learn.microsoft.com/en-us/fslogix/overview-what-is-fslogix)
@@ -144,21 +159,6 @@
 - [Create an Azure Virtual Desktop image by using VM Image Builder and PowerShell | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/image-builder-virtual-desktop)
 - [Azure VM Image Builder service DevOps task | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-devops-task)
 - [Create an image and use a user-assigned managed identity to access files in an Azure storage account | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-user-assigned-identity)
-
----
-# Networking and Firewalls
-
-- [Understanding Azure Virtual Desktop network connectivity | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/network-connectivity)
-- [Use Azure Firewall to protect Azure Virtual Desktop deployments | Microsoft Learn](https://learn.microsoft.com/en-us/azure/firewall/protect-azure-virtual-desktop)
-- [Required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/required-fqdn-endpoint?tabs=azure)
-- [Check access to required FQDNs and endpoints for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/check-access-validate-required-fqdn-endpoint)
-- [Proxy server guidelines for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/proxy-server-support)
-- [Analyze connection quality in Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-latency)
-- [RDP Shortpath for Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-shortpath?tabs=managed-networks)
-- [Remote Desktop Protocol (RDP) bandwidth requirements | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-bandwidth)
-- [Manage Network Watcher Agent virtual machine extension for Windows | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-agent-windows?tabs=portal)
-- [NetworK Watcher FAQ | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/frequently-asked-questions)
-- [Connection Monitor | Microsoft Learn](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-overview)
 
 ---
 # Monitoring
