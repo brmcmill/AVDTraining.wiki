@@ -2,7 +2,7 @@
 
 This wiki is a collection of training resources I've gathered over the years for Azure Virtual Desktop (AVD).
 
-- [1. Learn Training Paths](https://github.com/brmcmill/AVDTraining/wiki/Learn-Training-Paths)
-- [2. Learn Certification Paths](https://github.com/brmcmill/AVDTraining/wiki/Learn-Certification-Paths)
-- [3. Learn Docs](https://github.com/brmcmill/AVDTraining/wiki/Learn-Docs)
-- [4. Useful Resources](https://github.com/brmcmill/AVDTraining/wiki/Useful-Resources)
+- [1. Learn Training Paths](https://github.com/brmcmill/AVDTraining/wiki/1.-Foundational-Learn-Training-Paths)
+- [2. Learn Certification Paths](https://github.com/brmcmill/AVDTraining/wiki/2.-Learn-Certification-Paths)
+- [3. Learn Docs](https://github.com/brmcmill/AVDTraining/wiki/3.-Learn-Docs)
+- [4. Useful Resources](https://github.com/brmcmill/AVDTraining/wiki/4.-Useful-Resources)
