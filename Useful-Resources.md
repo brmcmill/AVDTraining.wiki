@@ -44,12 +44,11 @@ These resources cover a wide range of topics from deployment, optimization, moni
 - [Azure Virtual Desktop Accelerator - Imaging | GitHub](https://github.com/Azure/avdaccelerator/tree/main?tab=readme-ov-file#custom-image-build)
 - [Azure Virtual Desktop Accelerator - Custom Image Template Prereqs | GitHub](https://github.com/Azure/avdaccelerator/tree/main/workload/bicep/brownfield/customImageTemplatesPrerequisites)
 - [Custom Image Template Scripts | GitHub](https://github.com/Azure/RDS-Templates/tree/master/CustomImageTemplateScripts)
-- [Custom Image Templates | GitHub](https://github.com/Azure/RDS-Templates/tree/master/Custom-Image-Templates)
+- [Azure Virtual Desktop - MLZ - Zero Trust Imaging | GitHub](https://github.com/Azure/missionlz/tree/main/src/bicep/add-ons/imaging)
+- [AVD Federal Deployment - Create a Custom Image | GitHub](https://github.com/Azure/FederalAVD/blob/main/docs/quickStart.md#create-a-custom-image-optional)
 - [Azure Virtual Desktop - Jason Masten - Image Builder | GitHub](https://github.com/jamasten/AzureImageBuilder)
 - [Azure Virtual Desktop - Jason Masten - Image Builder Automation | GitHub](https://github.com/jamasten/AzureImageBuilderAutomation)
 - [Azure Image Builder - Quickstarts and Solutions | GitHub](https://github.com/Azure/azvmimagebuilder)
-- [Azure Virtual Desktop - MLZ - Zero Trust Imaging | GitHub](https://github.com/Azure/missionlz/tree/main/src/bicep/add-ons/imaging)
-- [AVD Federal Deployment - Create a Custom Image | GitHub](https://github.com/Azure/FederalAVD/blob/main/docs/quickStart.md#create-a-custom-image-optional)
 
 ## Intune
 
