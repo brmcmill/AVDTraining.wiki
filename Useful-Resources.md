@@ -20,6 +20,7 @@ These resources cover a wide range of topics from deployment, optimization, moni
 ## Azure Landing Zones
 
 - [Enterprise Scale Landing Zone | GitHub](https://github.com.mcas-gov.us/Azure/Enterprise-Scale)
+- [Mission Landing Zone | GitHub](https://github.com/Azure/missionlz/tree/main)
 
 ## Deployments
 
