@@ -1,4 +1,4 @@
-# Azure Virtual Desktop Foundational Docs
+# Foundational
 
 - [What is Azure Virtual Desktop? | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/overview)
 - [Licensing Azure Virtual Desktop | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/licensing)
