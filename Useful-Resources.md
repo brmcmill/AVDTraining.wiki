@@ -29,7 +29,7 @@ These resources cover a wide range of topics from deployment, optimization, moni
 - [AVD Federal Deployment | GitHub](https://www.github.com/azure/federalavd)
 - [AVD Deployment | Jonathan Core | GitHub](https://github.com/JCoreMS/HostPoolDeployment)
 
-## Session Host Replacements
+## Session Host Replacement
 
 - [Azure Virtual Desktop - AVD Session Host Replacer | GitHub](https://github.com/Azure/AVDSessionhostreplacer)
 - [Azure Virtual Desktop - Rip and Replace | GitHub](https://github.com/mikedzikowski/AVDRipAndReplace)
@@ -55,10 +55,6 @@ These resources cover a wide range of topics from deployment, optimization, moni
 
 - [Intune Configuration Profiles for AVD Optimization | GitHub](https://github.com/DanielWep/Intune-ConfigProfiles-AVD-Optimization)
 
-## Applications
-
-- [MSIX App Attach Event Log/Troubleshooting | GitHub](https://github.com/RMITBLOG/MSIX_APP_ATTACH/tree/master/MSIX%20Event%20Log%20tool)
-
 ## Monitoring
 
 - [Azure Virtual Desktop Alerts Solution | Azure Monitor Baseline Alerts](https://azure.github.io/azure-monitor-baseline-alerts/patterns/specialized/avd/)
@@ -67,6 +63,10 @@ These resources cover a wide range of topics from deployment, optimization, moni
 - [AVD Accelerator Workbooks | GitHub](https://github.com/Azure/avdaccelerator/tree/main/workload/workbooks)
 - [AVD Monitoring Workbooks - Jimmy Harper | GitHub](https://github.com/JimmyHarper/AVDMonitoring)
 - [Azure NetApp Files Workbook and Monitoring | GitHub](https://github.com/bsonnek/Azure-NetApp-Files-Workbook-and-Monitoring)
+
+## MSIX
+
+- [MSIX App Attach Event Log/Troubleshooting | GitHub](https://github.com/RMITBLOG/MSIX_APP_ATTACH/tree/master/MSIX%20Event%20Log%20tool)
 
 ## Naming and Tagging
 

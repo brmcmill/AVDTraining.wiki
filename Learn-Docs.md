@@ -80,6 +80,12 @@
 - [Configure Azure Virtual Desktop with Terraform | Microsoft Learn](https://learn.microsoft.com/en-us/azure/developer/terraform/configure-azure-virtual-desktop)
 
 ---
+# Azure Local
+
+- [Azure Virtual Desktop on Azure Local | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/azure-local-overview)
+- [Deploy Azure Virtual Desktop on Azure Local | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-desktop/deploy-azure-virtual-desktop?tabs=portal-session-host-configuration%2Cportal-standard%2Cportal&pivots=host-pool-session-host-configuration)
+
+---
 # Clients
 
 - [Windows App Overview | Microsoft Learn](https://learn.microsoft.com/en-us/windows-app/overview)
