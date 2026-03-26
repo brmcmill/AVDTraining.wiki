@@ -64,18 +64,6 @@ Special thanks to all the Microsoft MVPs, community bloggers, and content creato
 - **All GitHub contributors** to AVD open-source projects
 
 ---
-# Contributing
-
-Want to help improve this resource? We welcome contributions!
-
-- **Report issues** - Found broken links or outdated info? Let us know!
-- **Suggest resources** - Know of great AVD content? Share it!
-- **Improve content** - Submit pull requests with enhancements
-- **Share feedback** - Help us make this better for everyone
-
-See our [Contributing Guidelines](CONTRIBUTING.md) to get started.
-
----
 # License
 
 This repository is licensed under the [MIT License](LICENSE). External resources linked are subject to their respective licenses.
