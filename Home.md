@@ -58,16 +58,10 @@ Special thanks to all the Microsoft MVPs, community bloggers, and content creato
 - Technical bloggers and speakers
 
 **Notable Contributors:**
-- **Christiaan Brinkhoff** - AVD insights and best practices
-- **Tom Hickling** - Troubleshooting guidance
-- **Travis Roberts** - Tutorials and deployment guides
-- **Jason Masten** - Automation solutions
+- **Alex Knab**
+- **Jason Masten**
+- **Shawn Meyer**
 - **All GitHub contributors** to AVD open-source projects
-
-**Community Platforms:**
-- [AVD Tech Community](https://techcommunity.microsoft.com/category/azurevirtualdesktop) moderators and participants
-- Stack Overflow and Microsoft Q&A contributors
-- Discord and Reddit community members
 
 ---
 # Contributing
@@ -91,7 +85,6 @@ This repository is licensed under the [MIT License](LICENSE). External resources
 
 - ⭐ **Star this repo** to show your support
 - 👁️ **Watch for updates** - New resources added regularly
-- 🔔 **Subscribe** to [Azure Updates](https://azure.microsoft.com/en-us/updates/?category=compute&query=virtual%20desktop)
 - 💬 **Join the conversation** in the [Community](5.-Community-Resources.md)
 
 ---
