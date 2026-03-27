@@ -6,41 +6,41 @@ This wiki is a comprehensive collection of Azure Virtual Desktop (AVD) training 
 # Getting Started
 
 **New to AVD?** Start here:
-- **[0. Getting Started](0.-Getting-Started.md)** - Everything you need to begin
-- **[8. Glossary](8.-Glossary.md)** - Learn AVD terminology and acronyms
+- **[0. Getting Started](0.-Getting-Started)** - Everything you need to begin
+- **[8. Glossary](8.-Glossary)** - Learn AVD terminology and acronyms
 
 ---
 # Core Resources
 
 **Learning Paths:**
-- **[1. Learn Training Paths](1.-Learn-Training-Paths.md)** - Microsoft Learn courses by topic and skill level
-- **[2. Learn Certification Paths](2.-Learn-Certification-Paths.md)** - Study guides for AZ-140, AZ-104, AZ-305, and more
-- **[3. Learn Docs](3.-Learn-Docs.md)** - Quick access to official Microsoft documentation
+- **[1. Learn Training Paths](1.-Learn-Training-Paths)** - Microsoft Learn courses by topic and skill level
+- **[2. Learn Certification Paths](2.-Learn-Certification-Paths)** - Study guides for AZ-140, AZ-104, AZ-305, and more
+- **[3. Learn Docs](3.-Learn-Docs)** - Quick access to official Microsoft documentation
 
 **Practical Resources:**
-- **[4. GitHub Resources](4.-GitHub-Resources.md)** - GitHub repos
-- **[6. Troubleshooting Quick Reference](6.-Troubleshooting-Quick-Reference.md)** - Solutions to common issues
+- **[4. GitHub Resources](4.-GitHub-Resources)** - GitHub repos
+- **[6. Troubleshooting Quick Reference](6.-Troubleshooting-Quick-Reference)** - Solutions to common issues
 
 ---
 # Community & Support
 
-- **[5. Community Resources](5.-Community-Resources.md)** - Blogs, forums, Discord, and expert channels
-- **[7. What's New](7.-Whats-New.md)** - Recent updates and new features
+- **[5. Community Resources](5.-Community-Resources)** - Blogs, forums, Discord, and expert channels
+- **[7. What's New](7.-Whats-New)** - Recent updates and new features
 
 ---
 # Popular Learning Paths
 
 **For Beginners:**
-1. Complete [AZ-900: Azure Fundamentals](2.-Learn-Certification-Paths.md#az-900-microsoft-azure-fundamentals-track) (⏱️ ~10 hours)
+1. Complete [AZ-900: Azure Fundamentals](2.-Learn-Certification-Paths#az-900-microsoft-azure-fundamentals-track) (⏱️ ~10 hours)
 2. Take [Deliver Remote Desktops and Apps](https://learn.microsoft.com/en-us/training/paths/m365-wvd/) (⏱️ ~8 hours)
 3. Deploy your [first AVD environment](https://learn.microsoft.com/en-us/azure/virtual-desktop/quickstart?tabs=windows) (⏱️ ~2 hours)
 
 **For Certification (AZ-140):**
 **Estimated Time:** 40-60 hours of study + hands-on practice
 
-1. Review [Getting Started](0.-Getting-Started.md)
-2. Complete all [AZ-140 Training Paths](2.-Learn-Certification-Paths.md#az-140-microsoft-azure-virtual-desktop-specialty-track)
-3. Practice with [GitHub deployment tools](4.-GitHub-Resources.md#github-resources)
+1. Review [Getting Started](0.-Getting-Started)
+2. Complete all [AZ-140 Training Paths](2.-Learn-Certification-Paths#az-140-microsoft-azure-virtual-desktop-specialty-track)
+3. Practice with [GitHub deployment tools](4.-GitHub-Resources#github-resources)
 4. Take [Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
 
 ---
@@ -73,10 +73,10 @@ This repository is licensed under the [MIT License](LICENSE). External resources
 
 - ⭐ **Star this repo** to show your support
 - 👁️ **Watch for updates** - New resources added regularly
-- 💬 **Join the conversation** in the [Community](5.-Community-Resources.md)
+- 💬 **Join the conversation** in the [Community](5.-Community-Resources)
 
 ---
 
-**Questions?** Check our [Troubleshooting Guide](6.-Troubleshooting-Quick-Reference.md) or visit [Community Resources](5.-Community-Resources.md) for support channels.
+**Questions?** Check our [Troubleshooting Guide](6.-Troubleshooting-Quick-Reference) or visit [Community Resources](5.-Community-Resources) for support channels.
 
-**Ready to start learning?** Head to [Getting Started](0.-Getting-Started.md)!
+**Ready to start learning?** Head to [Getting Started](0.-Getting-Started)!
