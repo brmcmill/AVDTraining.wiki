@@ -24,7 +24,7 @@ This wiki is a comprehensive collection of Azure Virtual Desktop (AVD) training 
 ---
 # Community & Support
 
-- **[5. Community Resources](5.-Community-Resources)** - Blogs, forums, Discord, and expert channels
+- **[5. Community Resources](5.-Community-Resources)** - Blogs, resources, expert channels
 - **[7. What's New](7.-Whats-New)** - Recent updates and new features
 
 ---
