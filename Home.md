@@ -40,7 +40,7 @@ This wiki is a comprehensive collection of Azure Virtual Desktop (AVD) training 
 
 1. Review [Getting Started](0.-Getting-Started)
 2. Complete all [AZ-140 Training Paths](2.-Learn-Certification-Paths#az-140-microsoft-azure-virtual-desktop-specialty-track)
-3. Practice with [GitHub deployment tools](4.-GitHub-Resources#github-resources)
+3. Practice with [GitHub deployment tools](4.-GitHub-Resources)
 4. Take [Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
 
 ---
