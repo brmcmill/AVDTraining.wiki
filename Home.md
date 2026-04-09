@@ -60,8 +60,8 @@ Special thanks to all the Microsoft MVPs, community bloggers, and content creato
 **Notable Contributors:**
 - **Alex Knab**
 - **George Cue**
-- **John Slowe**
 - **Jason Masten**
+- **John Slowe**
 - **Shawn Meyer**
 - **All GitHub contributors** to AVD open-source projects
 
