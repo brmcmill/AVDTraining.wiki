@@ -71,13 +71,6 @@ Special thanks to all the Microsoft MVPs, community bloggers, and content creato
 This repository is licensed under the [MIT License](LICENSE). External resources linked are subject to their respective licenses.
 
 ---
-# Stay Connected
-
-- ⭐ **Star this repo** to show your support
-- 👁️ **Watch for updates** - New resources added regularly
-- 💬 **Join the conversation** in the [Community](5.-Community-Resources)
-
----
 
 **Questions?** Check our [Troubleshooting Guide](6.-Troubleshooting-Quick-Reference) or visit [Community Resources](5.-Community-Resources) for support channels.
 
