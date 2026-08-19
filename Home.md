@@ -84,7 +84,7 @@ Choose your journey based on your experience and goals:
 4. ✅ Take [Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
 5. ✅ Review [Troubleshooting Guide](6.-Troubleshooting-Quick-Reference)
 
-### 🟡 Track 3: Azure Admin → AZ-140 Certification
+### 🟡 Track 3: Azure Virtual Desktop Admin → AZ-140 Certification
 **Total Time: 40-60 hours + hands-on practice**
 
 1. ✅ Review [Getting Started](0.-Getting-Started) prerequisites
