@@ -75,7 +75,16 @@ Choose your journey based on your experience and goals:
 2. ✅ [Deliver Remote Desktops and Apps](https://learn.microsoft.com/en-us/training/paths/m365-wvd/) (⏱️ 8 hours)
 3. ✅ Deploy your [first AVD environment](https://learn.microsoft.com/en-us/azure/virtual-desktop/quickstart?tabs=windows) (⏱️ 2 hours)
 
-### 🟡 Track 2: Azure Admin → AZ-140 Certification
+### 🟡 Track 2: Azure Administrator → AZ-104 Certification
+**Total Time: 30-40 hours + hands-on practice**
+
+1. ✅ Review [Getting Started](0.-Getting-Started) prerequisites
+2. ✅ Complete all [AZ-104 Training Paths](2.-Learn-Certification-Paths#az-104-microsoft-azure-administrator-associate-track)
+3. ✅ Practice with [GitHub deployment tools](4.-GitHub-Resources)
+4. ✅ Take [Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
+5. ✅ Review [Troubleshooting Guide](6.-Troubleshooting-Quick-Reference)
+
+### 🟡 Track 3: Azure Admin → AZ-140 Certification
 **Total Time: 40-60 hours + hands-on practice**
 
 1. ✅ Review [Getting Started](0.-Getting-Started) prerequisites
@@ -84,7 +93,16 @@ Choose your journey based on your experience and goals:
 4. ✅ Take [Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
 5. ✅ Review [Troubleshooting Guide](6.-Troubleshooting-Quick-Reference)
 
-### 🔴 Track 3: Solutions Architect (Enterprise Focus)
+### 🔴 Track 4: Azure Solutions Architect → AZ-305 Certification
+**Total Time: 50-70 hours + hands-on practice**
+
+1. ✅ Earn the [AZ-104: Azure Administrator Associate certification](2.-Learn-Certification-Paths#az-104-microsoft-azure-administrator-associate-track)
+2. ✅ Complete all [AZ-305 Training Paths](2.-Learn-Certification-Paths#az-305-microsoft-azure-solutions-architect-track)
+3. ✅ Study [enterprise-scale AVD architectures](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/azure-virtual-desktop/azure-virtual-desktop)
+4. ✅ Take [Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
+5. ✅ Review [AVD Accelerator](https://github.com/Azure/avdaccelerator) for enterprise deployments
+
+### 🔴 Track 5: Solutions Architect (Enterprise Focus)
 **Self-paced, focus on architecture patterns**
 
 1. ✅ [Enterprise-scale AVD architectures](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/azure-virtual-desktop/azure-virtual-desktop)
