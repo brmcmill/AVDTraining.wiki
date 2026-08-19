@@ -35,7 +35,7 @@ Choose your journey based on your experience and goals:
 
 ┌─────────────────────────────────────────────────────────────┐
 │  🏗️ SOLUTIONS ARCHITECT?                                    │
-│  Start: Enterprise Architecture → Design Patterns           │
+│  Start: AZ-104 → AZ-305 → Enterprise Architecture           │
 │  📖 Full Guide: Getting Started (Architects Section)        │
 └─────────────────────────────────────────────────────────────┘
 ```
