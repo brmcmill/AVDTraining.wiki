@@ -19,7 +19,9 @@ Curated training, documentation, and tools for learning and managing Azure Virtu
 
 ## Acknowledgments
 
-Thanks to the Microsoft AVD team, Microsoft Learn authors, community creators, and open-source contributors. Special thanks to Alex Knab, George Cue, Jason Masten, John Slowe, and Shawn Meyer.
+Thanks to the Microsoft AVD team, Microsoft Learn authors, community creators, and open-source contributors. 
+
+Special thanks to **Alex Knab**, **George Cue**, **Jason Masten**, **John Slowe**, and **Shawn Meyer**.
 
 ## License
 
