@@ -16,31 +16,6 @@ This wiki is a comprehensive collection of Azure Virtual Desktop (AVD) training 
 **Then continue with your learning path below** ⬇️
 
 ---
-# 🎯 Which Path Is Right for You?
-
-Choose your journey based on your experience and goals:
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  🆕 NEW TO AZURE?                                           │
-│  Start: AZ-900 (10h) → AVD Fundamentals (8h) → First Lab   │
-│  📖 Full Guide: Getting Started                             │
-└─────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────┐
-│  💼 AZURE ADMIN SEEKING AZ-140 CERTIFICATION?              │
-│  Start: Review Prerequisites → AZ-140 Training (40-60h)     │
-│  📖 Full Guide: Certification Paths                         │
-└─────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────┐
-│  🏗️ SOLUTIONS ARCHITECT?                                    │
-│  Start: AZ-104 → AZ-305 → Enterprise Architecture           │
-│  📖 Full Guide: Getting Started (Architects Section)        │
-└─────────────────────────────────────────────────────────────┘
-```
-
----
 # Getting Started
 
 **New to AVD?** Start here:
