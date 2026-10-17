@@ -13,7 +13,7 @@ Curated training, documentation, and tools for learning and managing Azure Virtu
 | [Learn Docs](3.-Learn-Docs) | Find official guidance by task |
 | [GitHub Resources](4.-GitHub-Resources) | Find deployment tools, templates, and scripts |
 | [Community Resources](5.-Community-Resources) | Find community blogs, videos, and support |
-| [Troubleshooting Quick Reference](6.-Troubleshooting-Quick-Reference) | Diagnose common AVD issues |
+| [Troubleshooting](6.-Troubleshooting) | Diagnose common AVD issues |
 | [What's New](7.-Whats-New) | See changes to this wiki |
 | [Glossary](8.-Glossary) | Look up AVD terminology |
 
